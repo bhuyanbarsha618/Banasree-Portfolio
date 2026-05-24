@@ -1,0 +1,13 @@
+
+> barsha-creator-portfolio@0.0.0 dev
+> vite --host 127.0.0.1
+
+Port 5173 is in use, trying another one...
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m471[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5174[22m/[39m
+[2m11:45:02 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/styles/globals.css[22m
+[2m11:45:45 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m[2m11:45:45 am[22m [36m[1m[vite][22m[[2m11:52:21 am[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/styles/globals.css[22m
+[2m12:20:30 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles/globals.css[22m
+[2m12:20:40 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m[2m12:20:40 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/styles/globals.css[22m
